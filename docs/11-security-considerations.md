@@ -313,7 +313,9 @@ Beyond policy, specific data handling practices reduce risk when operating AI to
 - *Daubert v. Merrell Dow Pharmaceuticals, Inc.*, 509 U.S. 579 (1993)
 - FBI CJIS Security Policy v6.0 -- [CJIS Resource Center](https://www.fbi.gov/services/cjis)
 - NIST AI Risk Management Framework -- [AI RMF](https://www.nist.gov/artificial-intelligence)
-- Executive Order 14110 -- Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence (October 2023)
+- Executive Order 14179 -- Removing Barriers to American Leadership in Artificial Intelligence (January 23, 2025, rescinded EO 14110) -- [Federal Register](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence)
+- Current OMB AI guidance -- see [whitehouse.gov/omb](https://www.whitehouse.gov/omb/) for in-force memoranda
+- [AI Governance Laws](13-ai-governance-laws.md) -- federal and Texas statutory landscape
 
 ---
 

@@ -319,7 +319,9 @@ AI tools and models improve continuously. Training should not be a one-time even
 | Resource | URL | Description |
 |----------|-----|-------------|
 | FBI CJIS Security Policy | [https://www.fbi.gov/services/cjis](https://www.fbi.gov/services/cjis) | CJIS Security Policy Resource Center |
-| Executive Order 14110 | [https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/](https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/executive-order-on-the-safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence/) | Safe, Secure, and Trustworthy AI (October 2023) |
+| Executive Order 14179 | [Federal Register](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence) | Removing Barriers to American Leadership in AI (January 23, 2025, rescinded EO 14110) |
+| Current OMB AI Memoranda | [whitehouse.gov/omb](https://www.whitehouse.gov/omb/) | In-force federal AI guidance — verify currency |
+| AI Governance Laws | [13-ai-governance-laws.md](13-ai-governance-laws.md) | Federal and Texas AI governance landscape |
 | FedRAMP | [https://www.fedramp.gov](https://www.fedramp.gov) | Federal Risk and Authorization Management Program |
 | NIST AI RMF | [https://www.nist.gov/artificial-intelligence](https://www.nist.gov/artificial-intelligence) | AI Risk Management Framework |
 | FedRAMP Marketplace | [https://marketplace.fedramp.gov](https://marketplace.fedramp.gov) | Searchable catalog of authorized cloud services |
@@ -360,7 +362,9 @@ AI tools and models improve continuously. Training should not be a one-time even
 - [Model Selection](05-model-selection.md) -- Task-model matching and exact pull commands
 - [Prompting Guide](06-prompting-guide.md) -- Prompt engineering frameworks
 - FBI CJIS Security Policy v6.0 -- [CJIS Resource Center](https://www.fbi.gov/services/cjis)
-- Executive Order 14110 -- Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence (October 2023)
+- Executive Order 14179 -- Removing Barriers to American Leadership in AI (January 23, 2025, rescinded EO 14110) -- [Federal Register](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence)
+- Current OMB AI guidance -- see [whitehouse.gov/omb](https://www.whitehouse.gov/omb/) for in-force memoranda
+- [AI Governance Laws](13-ai-governance-laws.md) -- federal and Texas statutory landscape
 - FedRAMP -- [fedramp.gov](https://www.fedramp.gov/)
 - NIST AI Risk Management Framework -- [nist.gov/artificial-intelligence](https://www.nist.gov/artificial-intelligence)
 

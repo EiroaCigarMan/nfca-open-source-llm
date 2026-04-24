@@ -75,7 +75,7 @@ nfca-open-source-llm/
 1. **The Capability Gap** — AI tools are banned for CJI workloads, but the analytical need persists
    - Manual hours spent on summarization, pattern analysis, report drafting
    - Peer agencies deploying AI within their security boundaries
-   - Executive Order 14110 directing federal AI adoption
+   - Current federal AI posture — EO 14179 (in force; rescinded EO 14110), current OMB AI memoranda (M-25-21, M-25-22, M-26-04), NIST AI RMF — federal AI governance has been in flux; always verify currency
 2. **Three Value Drivers for Local Deployment**
    - Data sovereignty — all processing within your infrastructure
    - Cost predictability — fixed hardware vs. recurring subscriptions
@@ -461,7 +461,7 @@ nfca-open-source-llm/
 5. **Additional Resources**
    - Links to Ollama, Open WebUI, Presidio, and other referenced tools
    - FBI CJIS Security Policy resource center
-   - Government AI guidance (EO 14110, FedRAMP)
+   - Government AI guidance (EO 14179, current OMB AI memoranda, NIST AI RMF, FedRAMP)
    - Community forums and support channels
 
 ---

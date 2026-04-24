@@ -33,8 +33,8 @@ These tasks consume significant analyst hours every week — hours spent on mech
 
 This isn't a theoretical problem. Peer agencies are deploying AI capabilities:
 
-- **Executive Order 14110** (October 2023) directed federal agencies to accelerate responsible AI adoption
-- The **FedRAMP AI authorization pathway** continues expanding the catalog of approved AI services
+- Federal policy continues to encourage government AI adoption while the governance posture has shifted. **Executive Order 14179** (January 23, 2025, "Removing Barriers to American Leadership in AI") is the current governing federal AI executive action; it rescinded EO 14110 (October 2023). **OMB AI guidance** — currently M-25-21 and M-25-22 (April 3, 2025) and M-26-04 (December 11, 2025), superseding Biden-era M-24-10 and M-24-18 — directs federal agencies on AI use and acquisition. Verify currency before relying on any specific citation; the federal AI governance posture has been unusually dynamic. See [AI Governance Laws](13-ai-governance-laws.md) for the full federal and Texas landscape.
+- The **FedRAMP authorization pathway** continues expanding the catalog of approved AI services, though the underlying AI authorization priorities shifted under the current administration
 - State and local agencies deploying AI tools — whether cloud-based or self-hosted — report measurable improvements in case processing speed, pattern identification accuracy, and report quality
 
 Agencies without AI capability face a growing analytical throughput gap. The question is no longer *whether* to adopt AI, but *how* to do it within your security requirements.
@@ -235,9 +235,11 @@ The gap between "technically possible" and "CJIS compliant" is bridgeable with d
 
 ## References
 
-- Executive Order 14110 — Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence (October 2023)
+- Executive Order 14179 — Removing Barriers to American Leadership in Artificial Intelligence (January 23, 2025, rescinded EO 14110) — [Federal Register](https://www.federalregister.gov/documents/2025/01/31/2025-02172/removing-barriers-to-american-leadership-in-artificial-intelligence)
+- Current OMB AI guidance — see [whitehouse.gov/omb](https://www.whitehouse.gov/omb/) for in-force memoranda (federal AI posture has shifted multiple times; verify currency)
 - FBI CJIS Security Policy v6.0 — [CJIS Resource Center](https://www.fbi.gov/services/cjis)
 - FedRAMP Authorization — [fedramp.gov](https://www.fedramp.gov/)
+- See also: [AI Governance Laws](13-ai-governance-laws.md) — federal and Texas statutory landscape
 
 ---
 
