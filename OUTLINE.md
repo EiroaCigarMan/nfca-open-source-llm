@@ -28,6 +28,7 @@ nfca-open-source-llm/
 |   |-- 10-limitations-tradeoffs.md    # Honest limitations and when NOT to use local LLMs
 |   |-- 11-security-considerations.md  # Security considerations for AI-generated output
 |   |-- 12-next-steps.md              # Implementation roadmap and additional resources
+|   |-- 13-ai-governance-laws.md       # Federal and Texas AI governance landscape
 |
 |-- resources/
 |   |-- prompt-templates/

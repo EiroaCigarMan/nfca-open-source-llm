@@ -27,6 +27,7 @@ This repository provides the depth that a time-limited presentation cannot -- pa
 | Date | Change |
 |------|--------|
 | April 2026 | [Model Selection](docs/05-model-selection.md) updated — Quick Reference Table and Model Profiles now reflect the models actively deployed in production. |
+| April 2026 | [AI Governance Laws](docs/13-ai-governance-laws.md) chapter added — federal AI executive and OMB landscape (EO 14179 replacing rescinded EO 14110; OMB M-25-21, M-25-22, M-26-04) and Texas AI governance (TRAIGA Bus. & Com. Code Ch. 552; companion statutes SB 1964, HB 2818, HB 3512; DIR 1 TAC Ch. 219). Stale EO 14110 references replaced in docs 01, 11, 12, and OUTLINE.md. |
 
 ---
 
@@ -39,6 +40,7 @@ This repository provides the depth that a time-limited presentation cannot -- pa
 | **Analyst** | [Prompting Guide](docs/06-prompting-guide.md) | [Use Cases](docs/07-use-cases.md), [Prompt Templates](resources/prompt-templates/) |
 | **IT / Security** | [CJIS Compliance](docs/09-cjis-compliance.md) | [Hardware Guide](docs/04-hardware-guide.md), [Limitations](docs/10-limitations-tradeoffs.md) |
 | **Leadership** | [Why Local LLMs](docs/01-why-local-llms.md) | [Limitations & Tradeoffs](docs/10-limitations-tradeoffs.md), [Next Steps](docs/12-next-steps.md) |
+| **Legal / Policy** | [AI Governance Laws](docs/13-ai-governance-laws.md) | [CJIS Compliance](docs/09-cjis-compliance.md), [Security Considerations](docs/11-security-considerations.md) |
 
 ---
 
@@ -60,6 +62,7 @@ This repository provides the depth that a time-limited presentation cannot -- pa
 | 10 | [Limitations & Tradeoffs](docs/10-limitations-tradeoffs.md) | Honest limitations and when NOT to use local LLMs |
 | 11 | [Security Considerations](docs/11-security-considerations.md) | Legal, policy, and evidentiary considerations for AI-generated output |
 | 12 | [Next Steps](docs/12-next-steps.md) | Implementation roadmap, budget guidance, and additional resources |
+| 13 | [AI Governance Laws](docs/13-ai-governance-laws.md) | Federal and Texas AI governance landscape -- EO 14179, OMB memoranda, NIST AI RMF, TRAIGA (Business & Commerce Code Ch. 552), TX companion statutes, and consult-counsel checklist |
 
 ### Resources
 
