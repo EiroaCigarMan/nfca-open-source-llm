@@ -26,7 +26,6 @@ This repository is written for law enforcement agencies, fusion centers, real-ti
 
 | Date | Change |
 |------|--------|
-| April 2026 | Audience expanded — this guide now explicitly addresses law enforcement agencies, fusion centers, real-time crime centers, and other government agencies evaluating open-source AI. Reading level targeted at high school graduate. |
 | April 2026 | **[AI Governance Laws](docs/13-ai-governance-laws.md) chapter added** — new Chapter 13 mapping the federal and Texas AI governance landscape as of April 2026. Covers EO 14179 (replacing rescinded EO 14110), EO 14319, the December 11, 2025 federal preemption EO, OMB M-25-21, M-25-22, and M-26-04, NIST AI RMF 1.0 and the Generative AI Profile, Texas TRAIGA (Business & Commerce Code Ch. 552), Texas companion statutes (SB 1964, HB 2818, HB 3512), DIR 1 TAC Chapter 219, and how TRAIGA layers on existing Texas LE statutes (TCOLE, CCP Art. 2.132-2.134 and 39.14, Public Information Act, CUBI, TLETS). Includes a consult-counsel checklist. |
 | April 2026 | Stale Executive Order 14110 references replaced across docs 01, 11, 12, and OUTLINE.md. EO 14110 was rescinded by EO 14179 on January 23, 2025. |
 | April 2026 | [Model Selection](docs/05-model-selection.md) updated — Quick Reference Table and Model Profiles now reflect the models actively deployed in production. |
