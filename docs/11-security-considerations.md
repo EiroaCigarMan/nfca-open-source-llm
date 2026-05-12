@@ -14,6 +14,7 @@
 - [Departmental Policy Framework](#departmental-policy-framework)
 - [Incident Response for AI Misuse](#incident-response-for-ai-misuse)
 - [Data Handling Best Practices](#data-handling-best-practices)
+- [Software Vulnerability Management](#software-vulnerability-management)
 - [Key Takeaways](#key-takeaways)
 - [References](#references)
 
@@ -280,6 +281,41 @@ Beyond policy, specific data handling practices reduce risk when operating AI to
 - **Verify model integrity.** When downloading or transferring model files, validate checksums to ensure files have not been tampered with
 - **Document model versions.** Track which model version is deployed, when it was installed, and when it was last updated
 - **Do not fine-tune on CJI** without explicit authorization and additional security controls. Fine-tuning embeds training data into model weights, creating a persistent data exposure risk
+
+---
+
+## Software Vulnerability Management
+
+Local LLM runtimes are software, and software has vulnerabilities. Treat the LLM runtime the same way the agency treats any other server-side service: track versions, watch for advisories, and patch on a defined cadence.
+
+### Why this matters for LLM runtimes specifically
+
+LLM runtimes accept untrusted inputs (model files, prompts, API calls) and hold sensitive material in process memory at runtime — environment variables, API keys, system prompts, and the in-flight contents of every user's conversation. A memory-disclosure or remote-code-execution defect in the runtime can expose all of that to an attacker with network access to the API port. The CJIS Security Policy compliance posture established elsewhere in this repository depends on the runtime itself not being a leak vector.
+
+### Active advisory — CVE-2026-7482 ("Bleeding Llama")
+
+**Affected:** Ollama versions before 0.17.1.
+**Severity:** CVSS 9.1 (Critical).
+**Type:** Heap out-of-bounds read in the GGUF model loader.
+**Vector:** Unauthenticated remote. The `/api/create` endpoint accepts an attacker-supplied GGUF file in which the declared tensor offset and size exceed the file's actual length; during quantization the server reads past the allocated heap buffer.
+**Impact:** Leaks Ollama server process memory — environment variables, API keys, system prompts, and concurrent users' conversation data. Leaked contents can be exfiltrated by uploading the resulting model artifact through `/api/push` to an attacker-controlled registry.
+**Scope (per Cyera / Shodan-style telemetry):** ~300,000 internet-facing Ollama servers exposed at disclosure.
+
+**Remediation:**
+
+1. **Upgrade to Ollama 0.17.1 or later.** Verify with `ollama --version`.
+2. **Keep `OLLAMA_HOST` bound to `127.0.0.1`** (the default). Do not set `OLLAMA_HOST=0.0.0.0` on any host that is not behind an authenticating reverse proxy on a segmented network. Both `/api/create` and `/api/push` are unauthenticated in the upstream distribution.
+3. **Confirm port 11434 is not reachable** from outside the workstation or the segmented LLM network. A quick check from another host: `curl -sS http://<workstation-ip>:11434/api/tags` should fail to connect.
+4. **Review what is in the Ollama process environment.** Anything that would be costly to leak (cloud API keys, downstream service tokens, prompt-injected system prompts containing sensitive policy text) should be assumed exposed if a pre-0.17.1 instance was reachable from an untrusted network at any point.
+5. **Rotate credentials** that were present in the Ollama process environment on any instance that was both pre-0.17.1 and network-exposed.
+
+### Standing patch-management practices
+
+- **Subscribe to upstream security advisories.** [Ollama GitHub releases](https://github.com/ollama/ollama/releases) and the [Ollama security advisories tab](https://github.com/ollama/ollama/security/advisories) are the canonical sources.
+- **Track the deployed runtime version** in the same asset inventory used for other CJI-adjacent systems. "Latest" is not a version — record the actual numeric version that is installed.
+- **Define a patch SLA** for the runtime. A reasonable starting point: critical (CVSS ≥ 9.0) within 7 days, high within 30 days, medium within 90 days. The right numbers depend on agency policy and exposure.
+- **Test before rolling.** Validate that an upgraded runtime still loads the agency's approved model set and still serves prompts at expected latency before declaring the upgrade complete.
+- **Restart after upgrade.** A package upgrade does not by itself reload the running daemon. Confirm with `ollama --version` against the running service, not just the on-disk binary.
 
 ---
 

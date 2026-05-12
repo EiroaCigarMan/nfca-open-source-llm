@@ -87,7 +87,9 @@ Download the installer from [ollama.com/download](https://ollama.com/download) a
 ollama --version
 ```
 
-Expected output: a version number (e.g., `ollama version 0.6.2`). If this command returns a version, installation succeeded.
+Expected output: a version number (e.g., `ollama version 0.17.1` or newer). If this command returns a version, installation succeeded.
+
+> **Security advisory — CVE-2026-7482 ("Bleeding Llama"), CVSS 9.1.** Ollama versions **before 0.17.1** contain a heap out-of-bounds read in the GGUF model loader. An unauthenticated remote attacker can submit a crafted model through `/api/create` and leak Ollama server process memory — including environment variables, API keys, system prompts, and concurrent users' conversation data — then exfiltrate it via `/api/push`. **Upgrade to 0.17.1 or later.** Verify with `ollama --version` after install. Keep `OLLAMA_HOST` bound to `127.0.0.1` (the default) and never expose port `11434` to untrusted networks — both `/api/create` and `/api/push` are unauthenticated in the upstream distribution. See also [Security Considerations — Software Vulnerability Management](11-security-considerations.md#software-vulnerability-management).
 
 ### Step 2: Pull Your First Model (5-10 minutes)
 
